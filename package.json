@@ -1,0 +1,17 @@
+{
+  "name": "ticket-management-system",
+  "version": "1.0.0",
+  "description": "SPA for ticket management with role-based authentication and json-server APIs.",
+  "private": true,
+  "scripts": {
+    "auth-server": "json-server --watch auth-db.json --port 3001",
+    "data-server": "json-server --watch data-db.json --port 3002",
+    "start": "npx serve . --listen 8080",
+    "dev": "npx concurrently \"npm run auth-server\" \"npm run data-server\""
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.3",
+    "json-server": "^0.17.3",
+    "serve": "^14.2.0"
+  }
+}

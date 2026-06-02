@@ -1,0 +1,30 @@
+{
+  "technicians": [
+    { "id": 2, "name": "Developer Tech 1", "username": "tech1" },
+    { "id": 3, "name": "Developer Tech 2", "username": "tech2" }
+  ],
+  "tickets": [
+    {
+      "id": 1,
+      "title": "Printer not responding",
+      "type": "Incidente",
+      "description": "The office printer stops mid-print and shows error E12.",
+      "assignedTechId": 2,
+      "assignedTechName": "Developer Tech 1",
+      "clientId": 4,
+      "clientName": "Client User",
+      "status": "Asignado"
+    },
+    {
+      "id": 2,
+      "title": "Request access to CRM",
+      "type": "Requerimiento",
+      "description": "Client requires access to the new CRM module.",
+      "assignedTechId": null,
+      "assignedTechName": null,
+      "clientId": 4,
+      "clientName": "Client User",
+      "status": "Nuevo"
+    }
+  ]
+}

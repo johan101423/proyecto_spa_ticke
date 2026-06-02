@@ -1,0 +1,41 @@
+{
+  "roles": [
+    { "id": 1, "name": "admin" },
+    { "id": 2, "name": "tecnico" },
+    { "id": 3, "name": "cliente" }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin Master",
+      "email": "admin@example.com",
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Developer Tech 1",
+      "email": "tech1@example.com",
+      "username": "tech1",
+      "password": "tech123",
+      "role": "tecnico"
+    },
+    {
+      "id": 3,
+      "name": "Developer Tech 2",
+      "email": "tech2@example.com",
+      "username": "tech2",
+      "password": "tech123",
+      "role": "tecnico"
+    },
+    {
+      "id": 4,
+      "name": "Client User",
+      "email": "cliente@example.com",
+      "username": "cliente",
+      "password": "cliente123",
+      "role": "cliente"
+    }
+  ]
+}
